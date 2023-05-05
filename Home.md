@@ -1,3 +1,8 @@
 # VHF Header for LoRa chip
 ## Overview
-The code in this repository aims to control and VHF header designed to work with a LoRa module. The VHF header is the main outcome of my Bachelor's and Master's theses. During the Bachelor's thesis, I defined the specifications for the design task and I did the first approach of the circuit.
+The code in this repository aims to control and VHF header designed to work with a LoRa module. The VHF header is the main outcome of my Bachelor's and Master's theses. During the Bachelor's thesis, I defined the specifications for the design task and I did the first approach of the circuit and later on, during the Master's thesis the first design of the circuit was improved. The main outcomes obtained from this last development were two circuits:
+* The VHF header circuit
+* The synthesiser evaluation circuit.
+For further information about the topologies of the circuits above, please consult the section _Design_.
+
+## Design
