@@ -6,11 +6,23 @@ The code in this repository aims to control and VHF header designed to work with
 
 For further information about the topologies of the circuits above, please consult the section _Design_.
 ## Design
-The topology of the design is shown is the next image
+The topology of the design is shown is the next image:
 INSERT IMAGE
 The components which are going to be managed are:
 * The variable attenuator.
 * The switches.
 * The synthesiser
 
-The circuit are shown in the next image
+The circuits are shown in the next image:
+
+
+## Intrumentation
+The ESP32 development board used for controlling the components is shown below:
+
+The laboratory instrumentation used for the measurements are:
+* EX354RT TRIPLE POWER SUPPLY
+* Agilent  E3620A Dual Output DC Power Supply
+* Agilent E440B spectrum analyser
+* Siglent  SSG3032X Signal generator
+## Measurements of the variable attenuator
+For this process, I performed two set of measurements. The first one was for comparing the real performance with the performance specified by the manufacturer. The second one was for testing the values of attenuations I needed for my system.
