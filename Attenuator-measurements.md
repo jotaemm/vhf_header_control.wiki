@@ -40,3 +40,38 @@ By setting '0' in several pins, it is possible to configure any attenuation betw
 * 16 dB (01 1111)
 
 ![att_16](https://github.com/jotaemm/vhf_header_control/assets/99976389/38fb2c16-e40c-491d-99b1-32ef2e6d2c04)
+
+As it can be seen it the images above, up to 4 dB the attenuation is reasonably accurated. However, when the attenuation configured increases the attenuation obtained is less precise. This is due to the impedance missmatch at the attenuator output as this impedance varies with the attenuation configured as follows Z = Z0*10e(Latt/20). For my application, I will use attenuations up to 3 dB so I won't be affected by this.
+## Measurements of the attenuator
+Since the convertion gain of the transmitter is 27 dB and the input power is 7 dBm, we need to configure the attenuation for getting an output power from 30 dBm to 33 dBm. So the values of attenuation I need goes from 1.2 dB to 4.2 dB with steps of 0.5 dB.
+* 1.2 dB
+
+![att_IL](https://github.com/jotaemm/vhf_header_control/assets/99976389/f46ca947-93fd-488b-ae32-adc0e2d8ef52)
+* 1.7 dB
+
+![att_0-5](https://github.com/jotaemm/vhf_header_control/assets/99976389/4567716c-f021-4b3d-a95f-4d31d5ae3930)
+
+* 2.2 dB
+
+![att_1](https://github.com/jotaemm/vhf_header_control/assets/99976389/1450aceb-3202-41ae-bf1b-a70a80401b63)
+
+* 2.7 dB
+
+![att_1-5](https://github.com/jotaemm/vhf_header_control/assets/99976389/2ecb849e-526e-4c1b-8a9a-15d0fcb5db05)
+
+* 3.2 dB
+
+![att_2](https://github.com/jotaemm/vhf_header_control/assets/99976389/14ff798b-6f22-4c21-b8eb-9ccf2f6680dd)
+
+
+* 3.7 dB
+
+![att_2-5](https://github.com/jotaemm/vhf_header_control/assets/99976389/c749b521-f1e1-4596-b2f4-169e0a368cf7)
+
+
+* 4.2 dB
+
+![att_3](https://github.com/jotaemm/vhf_header_control/assets/99976389/14d9a8bc-6283-4629-b6ce-7cfb0634cb1e)
+
+
+
